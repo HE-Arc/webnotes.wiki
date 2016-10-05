@@ -4,6 +4,7 @@
 # Requete SQL: 
 ## Create 
    + Truc
+
 ## Read 
  + Vérifier email et nom d'utilisateur de la table User
  + Vérifier nom dans la table Group
