@@ -2,15 +2,15 @@
 
 
 # Requete SQL: 
-* Create 
+## Create 
    + 
-* Read 
+## Read 
  + Vérifier email et nom d'utilisateur de la table User
  + Vérifier nom dans la table Group
  + Sélectionner les utilisateurs dans la table User 
 
-* Update  
+## Update  
  + Ajouter un utilisateur dans la table User
  + Ajouter un groupe dans la table Group 
 
-* Delete 
+## Delete 
