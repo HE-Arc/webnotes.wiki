@@ -1,25 +1,23 @@
-# Structure des tables de la base de données
-
 ## Table Users
 
-|ID|Name|Password|E-mail|Avatar|
+| ID | Name | Password | E-mail | Avatar |
 
 ## Table Notes
 
-|ID|Title|Descritpion|Content|Date|Admin|
+| ID | Title | Descritpion | Content | Date | Admin |
 
 ## Table Groups
 
-|ID|Name|Description|Icon|Admin|
+| ID | Name | Description | Icon | Admin |
 
 ## Table Users/Groups
 
-|UserID|GroupID|
+| UserID | GroupID |
 
 ## Table Groups/Notes
 
-|GroupID|NoteID|CanModify|
+| GroupID | NoteID | CanModify |
 
 ## Table Users/Notes
 
-|UserID|NoteID|CanModify|
+| UserID | NoteID | CanModify |
