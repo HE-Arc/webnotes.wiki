@@ -1,23 +1,23 @@
-## Table Users
+### Table Users
 
 | ID | Name | Password | E-mail | Avatar |
 
-## Table Notes
+### Table Notes
 
 | ID | Title | Descritpion | Content | Date | Admin |
 
-## Table Groups
+### Table Groups
 
 | ID | Name | Description | Icon | Admin |
 
-## Table Users/Groups
+### Table Users/Groups
 
 | UserID | GroupID |
 
-## Table Groups/Notes
+### Table Groups/Notes
 
 | GroupID | NoteID | CanModify |
 
-## Table Users/Notes
+### Table Users/Notes
 
 | UserID | NoteID | CanModify |
