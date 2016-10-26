@@ -1,28 +1,32 @@
 ## Structure
 
-### Table Users
+### Table users
 
-| ID | Name | Password | E-mail | Avatar |
+| id | name | password | mail | avatar |
 
-### Table Notes
+### Table notes
 
-| ID | Title | Descritpion | Content | Date | Admin |
+| id | title | descritpion | create_at | update_at | creator |
 
-### Table Groups
+### Table notes_releases
 
-| ID | Name | Description | Icon | Admin |
+| id | title | description | content | create_at | update_at | note_id| author |
 
-### Table Users/Groups
+### Table groups
 
-| UserID | GroupID |
+| id | name | description | icon | admin |
 
-### Table Groups/Notes
+### Table users/groups
 
-| GroupID | NoteID | CanModify |
+| user_id | group_id |
 
-### Table Users/Notes
+### Table groups/notes
 
-| UserID | NoteID | CanModify |
+| group_id | note_id | can_modify |
+
+### Table users/notes
+
+| user_id | note_id | can_modify |
 
 
 ## Schéma
