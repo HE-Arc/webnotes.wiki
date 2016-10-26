@@ -16,15 +16,15 @@
 
 | id | name | description | icon | admin |
 
-### Table users/groups
+### Table users_groups
 
 | user_id | group_id |
 
-### Table groups/notes
+### Table groups_notes
 
 | group_id | note_id | can_modify |
 
-### Table users/notes
+### Table users_notes
 
 | user_id | note_id | can_modify |
 
