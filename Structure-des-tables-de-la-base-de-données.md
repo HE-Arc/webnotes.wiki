@@ -1,3 +1,5 @@
+## Structure
+
 ### Table Users
 
 | ID | Name | Password | E-mail | Avatar |
